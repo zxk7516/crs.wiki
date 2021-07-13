@@ -5,6 +5,7 @@ mkdir /var/lib/postgres
 useradd postgres
 chown postgres -R /var/lib/postgres
 chgrp postgres -R /var/lib/postgres
+chmod 755 -R /var/lib/postgres
 su postgres
 cd /var/lib/postgres
 initdb -D /var/lib/postgres/data
