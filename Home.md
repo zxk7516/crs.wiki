@@ -1,1 +1,1 @@
-1 安装postgres
+1 安装postgres[🔗](https://github.com/zxk7516/crs/wiki/%E5%AE%89%E8%A3%85-%E8%BF%90%E8%A1%8C-Postgresql)
